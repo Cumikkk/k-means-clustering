@@ -47,7 +47,7 @@ Program ini mendemonstrasikan cara kerja algoritma K-Means Clustering untuk meng
 
 ## Library yang Digunakan
 
-- `scikit-learn` — algoritma K-Means dan generate data
-- `numpy` — operasi array
-- `matplotlib` — visualisasi scatter plot
-- `pandas` — manipulasi data
+- `scikit-learn` untuk algoritma K-Means dan generate data
+- `numpy` untuk operasi array
+- `matplotlib` untuk visualisasi scatter plot
+- `pandas` untuk manipulasi data
