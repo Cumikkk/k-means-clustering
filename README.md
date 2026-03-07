@@ -1,6 +1,6 @@
 # K-Means Clustering
 
-Tugas mata kuliah Kecerdasan Komputasional — implementasi algoritma K-Means Clustering menggunakan Python.
+Tugas mata kuliah Kecerdasan Komputasional tentang implementasi algoritma K-Means Clustering menggunakan Python.
 
 ## Deskripsi
 
