@@ -4,7 +4,7 @@ Tugas mata kuliah Kecerdasan Komputasional tentang implementasi algoritma K-Mean
 
 ## Deskripsi
 
-Program ini mendemonstrasikan cara kerja algoritma K-Means Clustering untuk mengelompokkan data ke dalam beberapa cluster. Data yang digunakan adalah data sintetis (buatan) yang di-generate menggunakan library `scikit-learn`.
+Program ini mendemonstrasikan cara kerja algoritma K-Means Clustering untuk mengelompokkan data ke dalam beberapa cluster. Data yang digunakan adalah data sintetis (buatan) yang digenerate menggunakan library `scikit-learn`.
 
 ## Hasil
 
