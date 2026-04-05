@@ -39,15 +39,8 @@ Program ini mendemonstrasikan cara kerja algoritma K-Means Clustering untuk meng
 3. Install ekstensi **Python** dan **Jupyter** (by Microsoft) via Extensions (`Ctrl+Shift+X`)
 4. Buka terminal di VS Code (`Ctrl+\``) lalu install library:
 ```
-   pip install numpy pandas matplotlib scikit-learn notebook
+   pip install numpy pandas matplotlib scikit-learn seaborn notebook
 ```
 5. Buka file `K_Means_Clustering.ipynb`
 6. Klik **Select Kernel** di pojok kanan atas → pilih interpreter Python yang terinstall
 7. Klik **Run All** di toolbar atas
-
-## Library yang Digunakan
-
-- `scikit-learn` untuk algoritma K-Means dan generate data
-- `numpy` untuk operasi array
-- `matplotlib` untuk visualisasi scatter plot
-- `pandas` untuk manipulasi data
